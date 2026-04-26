@@ -12,6 +12,7 @@ Project Requirements
     -One sound effect of audience chatting in the library scene
     -Another sound effect of audience gasping during chairs scene
     -another sound effect of projector playing
+    -background music for start scene
         -all taken from https://freesound.org/
         
 2+ image assets
