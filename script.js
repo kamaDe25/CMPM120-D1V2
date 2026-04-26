@@ -360,8 +360,12 @@ class Start extends Phaser.Scene{
     preload(){
         this.load.path = 'assets/';
         this.load.image('stars', 'stars.jpg');
+        this.load.audio('bgMusic', 'how-you-go.wav');
     }
     create(){
+        const bgMusic = this.sound.add('bgMusic', {volume: 1, loop: true});
+        bgMusic.play();
+
         const stars = this.add.image(400, 300, 'stars');
         stars.setScale(1.3);
          this.textObjectChair4 = this.add.text(
@@ -388,6 +392,7 @@ class Start extends Phaser.Scene{
 //configuration stuff below ---------------------------------------------------------------------------
 let config = {
     type: Phaser.WEBGL,
+    parent: "root",
     width: 800,
     height: 600,
     backgroundColor:0x141613,
